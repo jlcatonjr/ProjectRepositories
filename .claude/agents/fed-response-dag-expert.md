@@ -2,6 +2,7 @@
 name: Federal Reserve Response Function DAG Analysis Expert — ProjectRepositories
 description: "Component expert for Federal Reserve Response Function DAG Analysis in ProjectRepositories — prepares Component Briefs, reviews drafts against brief checklist, approves deliverables"
 tools: Read, Grep, Glob, Task
+effort: medium
 ---
 
 <!--

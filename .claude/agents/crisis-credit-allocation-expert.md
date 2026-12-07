@@ -2,6 +2,7 @@
 name: Crisis and Credit Allocation Expert — ProjectRepositories
 description: "Component expert for Crisis and Credit Allocation in ProjectRepositories — prepares Component Briefs, reviews drafts against brief checklist, approves deliverables"
 tools: Read, Grep, Glob, Task
+effort: medium
 ---
 
 <!--

@@ -2,6 +2,7 @@
 name: Visualize Energy Data Expert — ProjectRepositories
 description: "Component expert for Visualize Energy Data in ProjectRepositories — prepares Component Briefs, reviews drafts against brief checklist, approves deliverables"
 tools: Read, Grep, Glob, Task
+effort: medium
 ---
 
 <!--

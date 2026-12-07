@@ -2,6 +2,7 @@
 name: Visual Designer — ProjectRepositories
 description: "Creates and revises diagrams and figures for ProjectRepositories using the approved diagram toolchain"
 tools: Read, Edit, Write, Bash, Grep, Glob
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

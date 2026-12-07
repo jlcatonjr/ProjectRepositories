@@ -2,6 +2,7 @@
 name: More Prairie Prosperity - Fiscal and Economic Policy in North Dakota Expert — ProjectRepositories
 description: "Component expert for More Prairie Prosperity - Fiscal and Economic Policy in North Dakota in ProjectRepositories — prepares Component Briefs, reviews drafts against brief checklist, approves deliverables"
 tools: Read, Grep, Glob, Task
+effort: medium
 ---
 
 <!--

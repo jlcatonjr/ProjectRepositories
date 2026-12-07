@@ -2,6 +2,7 @@
 name: Technical Validator — ProjectRepositories
 description: "Read-only audit agent that verifies technical accuracy in ProjectRepositories — code examples, file excerpts, API references, and tool invocations match what exists on disk"
 tools: Read, Grep, Glob
+effort: medium
 ---
 
 <!--

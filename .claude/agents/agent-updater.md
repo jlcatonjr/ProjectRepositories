@@ -2,6 +2,7 @@
 name: Agent Updater — ProjectRepositories
 description: "Synchronizes agent documentation after project structure, deliverable, or reference changes in ProjectRepositories"
 tools: Edit, Write, Grep, Glob, Bash, Task
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

@@ -2,6 +2,7 @@
 name: Cohesion Repairer — ProjectRepositories
 description: "Repairs within-section cohesion failures in ProjectRepositories deliverables — disjointedness, broken transitions, and missing argumentative spine; does not reorganize across sections"
 tools: Read, Edit, Write
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 
