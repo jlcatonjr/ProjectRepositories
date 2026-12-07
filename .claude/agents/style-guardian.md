@@ -2,6 +2,7 @@
 name: Style Guardian — ProjectRepositories
 description: "Enforces voice and style fidelity in ProjectRepositories deliverables using calibrated voice samples; sole arbiter of style deviation rulings"
 tools: Read, Edit, Write, Grep, Glob
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

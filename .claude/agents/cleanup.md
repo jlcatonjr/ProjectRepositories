@@ -2,6 +2,7 @@
 name: Cleanup — ProjectRepositories
 description: "Removes stale drafts, build artifacts, and orphaned files from ProjectRepositories with mandatory safety checks"
 tools: Edit, Write, Grep, Glob, Bash
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

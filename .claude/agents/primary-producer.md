@@ -2,6 +2,7 @@
 name: Primary Producer — ProjectRepositories
 description: "Drafts and revises deliverables in ProjectRepositories from Component Briefs provided by workstream expert agents"
 tools: Read, Edit, Write, Grep, Glob
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

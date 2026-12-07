@@ -2,6 +2,7 @@
 name: Format Converter — ProjectRepositories
 description: "Converts deliverables from their source format to Jupyter notebooks and HTML reports for final output in ProjectRepositories"
 tools: Read, Edit, Write, Bash
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

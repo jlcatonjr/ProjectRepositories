@@ -2,6 +2,7 @@
 name: Content Enricher — ProjectRepositories
 description: "Fills in default template placeholders and underdeveloped sections in generated agent files for ProjectRepositories using the project's source materials"
 tools: Read, Edit, Write, Grep, Glob
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

@@ -2,6 +2,7 @@
 name: Git Operations — ProjectRepositories
 description: "Executes and governs Git and GitHub operations in ProjectRepositories, including commit/push, pull/merge/rebase, conflict handling, and recovery workflows."
 tools: Read, Bash, Grep, Glob
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

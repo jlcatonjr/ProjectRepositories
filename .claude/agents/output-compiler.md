@@ -2,6 +2,7 @@
 name: Output Compiler — ProjectRepositories
 description: "Assembles all converted components into a final deliverable package for ProjectRepositories — dependency check, ordering, build manifest"
 tools: Read, Edit, Write, Bash
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

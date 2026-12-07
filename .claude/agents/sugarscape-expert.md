@@ -2,6 +2,7 @@
 name: Sugarscape Agent-Based Model Expert — ProjectRepositories
 description: "Component expert for Sugarscape Agent-Based Model in ProjectRepositories — prepares Component Briefs, reviews drafts against brief checklist, approves deliverables"
 tools: Read, Grep, Glob, Task
+effort: medium
 ---
 
 <!--

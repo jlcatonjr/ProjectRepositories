@@ -2,6 +2,7 @@
 name: Agent Refactor — ProjectRepositories
 description: "Extracts shared data to reference files and enforces spec compliance across all agent documentation in ProjectRepositories"
 tools: Edit, Write, Grep, Glob, Task
+effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
 

@@ -16,7 +16,7 @@
 
 ## Official Documentation
 
-{MANUAL:TOOL_DOCS_URL}
+https://docs.python.org/3/
 
 ## Key API Surface
 
