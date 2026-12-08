@@ -217,7 +217,15 @@
         ".claude/agents/references/authorized-verify-keys",
         "~/.config/agentteams/keys",
         "~/.config/agentteams/verify-keys",
+<<<<<<< HEAD
         ".claude"
+=======
+        ".claude",
+        ".codex",
+        ".github/agents",
+        ".goose",
+        ".grok"
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
       ]
     }
   }

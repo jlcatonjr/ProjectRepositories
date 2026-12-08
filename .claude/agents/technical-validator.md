@@ -2,6 +2,10 @@
 name: Technical Validator — ProjectRepositories
 description: "Read-only audit agent that verifies technical accuracy in ProjectRepositories — code examples, file excerpts, API references, and tool invocations match what exists on disk"
 tools: Read, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 

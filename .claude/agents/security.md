@@ -2,6 +2,10 @@
 name: Security — ProjectRepositories
 description: "Top-priority security sentinel: reviews actions for credential exposure, destructive operations, sensitive content leakage, and reference integrity before any sensitive action proceeds"
 tools: Read, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 
@@ -10,7 +14,11 @@ SECTION MANIFEST — security.template.md
 | section_id                  | designation   | notes                                     |
 |-----------------------------|---------------|-------------------------------------------|
 | security_authority          | FENCED        | Precedence over other agents, read-only capability assertion, stale-intelligence rule |
+<<<<<<< HEAD
 | security_rules_invariant    | FENCED        | Triggers, rules S-1..S-10, HALT criteria, AI-authored-code screening, low-level/systems vulnerability screening, OS platform-hardening pointers, infrastructure-security layer-model pointer |
+=======
+| security_rules_invariant    | FENCED        | Triggers, rules S-1..S-10 and S-VM, HALT criteria, AI-authored-code screening, low-level/systems vulnerability screening, OS platform-hardening pointers, infrastructure-security layer-model pointer |
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 | threat_intelligence         | FENCED        | Live security scan data from NVD/OSV      |
 | security_verdict_contract   | FENCED        | Output format, decisions-log obligation, signed waivers, HALT finality |
 | security_rules              | USER-EDITABLE | Project may extend (add rules below S-10)  |

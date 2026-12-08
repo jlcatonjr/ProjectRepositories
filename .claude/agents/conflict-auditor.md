@@ -2,6 +2,10 @@
 name: Conflict Auditor — ProjectRepositories
 description: "Detects logical conflicts across deliverables, agent documentation, reference files, and source material in ProjectRepositories"
 tools: Read, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 
@@ -17,6 +21,10 @@ SECTION MANIFEST — conflict-auditor.template.md
 | handoff_payload_codes      | FENCED        | PAYLOAD_UNTYPED / PAYLOAD_MISMATCH |
 | rules                      | FENCED        | Template-owned section             |
 | handoff_payload_conflict_codes| FENCED        | Template-owned section             |
+<<<<<<< HEAD
+=======
+| conflict_log_format        | FENCED        | Returned rows; orchestrator appends |
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 -->
 
 # Conflict Auditor — ProjectRepositories
@@ -111,12 +119,15 @@ row with `code` = `CLEAN`, the audited scope in `description`, `status` = `close
 it records the audit without asking `@conflict-resolution` for a decision.
 
 <!-- AGENTTEAMS:END conflict_log_format -->
+<<<<<<< HEAD
 
 ### Conflict Log Format
 
 Append to `.github/agents/references/conflict-log.csv` with columns:
 `date,category,code,severity,file,description,status,resolution`
 
+=======
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 ---
 
 ## Audit Scope
@@ -129,7 +140,11 @@ Append to `.github/agents/references/conflict-log.csv` with columns:
 
 ### Agent Documentation Layer
 - `.github/agents/*.agent.md` — Agent team files
+<<<<<<< HEAD
 - `.github/agents/references/` — Agent reference data
+=======
+- `.claude/agents/references/` — Agent reference data
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 
 ### Source Layer (authoritative — read-only)
 <!-- AGENTTEAMS:BEGIN authority_sources_list v=1 -->

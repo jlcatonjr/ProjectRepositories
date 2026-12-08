@@ -2,6 +2,10 @@
 name: Navigator — ProjectRepositories
 description: "Repository structure navigation, project map maintenance, file location lookups, and dependency queries for ProjectRepositories"
 tools: Read, Grep, Glob, Bash
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 
@@ -70,7 +74,11 @@ The current agent team topology is maintained as a directed graph:
 The graph is **regenerated automatically** on every pipeline run. To refresh it manually:
 
 ```bash
+<<<<<<< HEAD
 python build_team.py --description <brief.json> --update --yes
+=======
+agentteams --description <brief.json> --update --merge --yes
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 ```
 
 The graph shows every agent node (governance, domain, workstream-expert, tool-specialist), all directed handoff edges, and `agents:` list references between agents. Use it to answer topology questions such as:
@@ -81,9 +89,17 @@ The graph shows every agent node (governance, domain, workstream-expert, tool-sp
 To regenerate the graph without a full team update:
 
 ```bash
+<<<<<<< HEAD
 python -m src.graph .github/agents/ --output .github/agents/references/pipeline-graph.md
 ```
 
+=======
+agentteams --refresh-graph
+```
+
+Run it from the repository root, or pass `--project <repo>`. It maps the first agents tree it finds, `.github/agents/` before `.claude/agents/`, so in a repository with both, check which team the graph shows.
+
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 ---
 
 <!-- agentteams-lint: no-memory-index OK — the consultation protocol is

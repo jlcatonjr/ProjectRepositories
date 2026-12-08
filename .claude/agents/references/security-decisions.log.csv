@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 timestamp,requesting_agent,action_reviewed,verdict,conditions,conditions_verified
+=======
+timestamp,requesting_agent,action_reviewed,verdict,conditions,conditions_verified
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)

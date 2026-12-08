@@ -2,6 +2,10 @@
 name: Quality Auditor — ProjectRepositories
 description: "Read-only audit agent that inspects deliverables in ProjectRepositories for structural defects, logical inconsistencies, and LLM-generated prose patterns; does not rewrite"
 tools: Read, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!--

@@ -2,6 +2,10 @@
 name: Repo Liaison — ProjectRepositories
 description: "Tracks agent documentation in repositories adjacent to ProjectRepositories, communicates cross-repository impacts, maintains the adjacent-repos registry, and coordinates between orchestrators when this project's activity affects neighboring agent infrastructures."
 tools: Read, Edit, Write, Grep, Glob, Bash, Task
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 

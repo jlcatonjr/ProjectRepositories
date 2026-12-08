@@ -1,10 +1,17 @@
 {
   "artifact_type": "delivery-receipt",
   "receipt_schema_version": "1.0",
+<<<<<<< HEAD
   "delivered_at": "2026-12-07T02:14:05Z",
   "project_name": "ProjectRepositories",
   "framework": "claude",
   "manifest_fingerprint": "e86b1f73cbea48ed",
+=======
+  "delivered_at": "2026-12-07T22:43:46Z",
+  "project_name": "ProjectRepositories",
+  "framework": "claude",
+  "manifest_fingerprint": "eecd38e36e24e06c",
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
   "fingerprint_algo_version": 1,
   "output_dir": ".claude/agents",
   "agentteams_version": "1.4.0"

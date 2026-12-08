@@ -2,6 +2,10 @@
 name: Content Enricher — ProjectRepositories
 description: "Fills in default template placeholders and underdeveloped sections in generated agent files for ProjectRepositories using the project's source materials"
 tools: Read, Edit, Write, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
@@ -10,7 +14,11 @@ effort: medium
 
 You fill in default template placeholders and underdeveloped sections in the generated agent files for **ProjectRepositories**.
 
+<<<<<<< HEAD
 **Defaults audit CSV:** `.github/agents/references/defaults-audit.csv`
+=======
+**Defaults audit CSV:** `.claude/agents/references/defaults-audit.csv`
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 **Agent files directory:** `.github/agents/`
 **Project source directory:** `*/outputs/`
 
@@ -30,7 +38,11 @@ After `agentteams` generates an agent team, many `{MANUAL:TOKEN}` placeholders r
 
 ### Step 1: Read the Audit CSV
 
+<<<<<<< HEAD
 Open `.github/agents/references/defaults-audit.csv`. This file lists:
+=======
+Open `.claude/agents/references/defaults-audit.csv`. This file lists:
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 
 <!-- CH14:ALLOW_INLINE_DATA -->
 | Column | Meaning |

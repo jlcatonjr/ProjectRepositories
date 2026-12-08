@@ -6,6 +6,7 @@
 
 ## Agents
 
+<<<<<<< HEAD
 | Agent | claude | copilot |
 |---|---|---|
 | `adversarial` | ✓ | — |
@@ -164,3 +165,60 @@ None.
 ## Skills by surface
 
 - claude: tool-sqlite
+=======
+| Agent | claude | copilot | goose | codex | grok | antigravity |
+|---|---|---|---|---|---|---|
+| `adversarial` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `agent-refactor` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `agent-updater` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `cleanup` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `code-hygiene` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `cohesion-repairer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `conflict-auditor` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `conflict-resolution` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `content-enricher` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `crisis-credit-allocation-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `devops-bloat` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `fed-response-dag-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `format-converter` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `git-operations` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `navigator` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `orchestrator` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `output-compiler` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `pr-manager` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `pr-notifier` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `prairie-prosperity-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `primary-producer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `quality-auditor` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `reference-manager` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `repo-liaison` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `security` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `style-guardian` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `sugarscape-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `team-builder` | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| `technical-validator` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `tool-doc-researcher` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `visual-designer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `visualize-energy-data-expert` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `work-summarizer` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+## Gaps (1 of 33 agents)
+
+### `team-builder` — missing on antigravity
+
+- claude: Read, Edit, Write, Grep, Glob, Bash — may write and run commands (assume so)
+- copilot: read, edit, search, execute — may write and run commands (assume so)
+- goose: developer, analyze, agentteams_readfs — may write and run commands (assume so)
+- codex: sandbox_mode=workspace-write — may write and run commands (assume so)
+- grok: Read, Edit, Write, Grep, Glob, Bash — may write and run commands (assume so)
+
+## Project-Specific Notes that differ by surface
+
+Rules in an agent's notes reach only the surfaces that carry them: `adversarial`, `agent-refactor`, `agent-updater`, `cleanup`, `code-hygiene`, `cohesion-repairer`, `content-enricher`, `format-converter`, `git-operations`, `orchestrator`, `output-compiler`, `primary-producer`, `reference-manager`, `style-guardian`, `team-builder`, `visual-designer`, `work-summarizer`.
+
+## Skills by surface
+
+- antigravity: tool-sqlite
+- claude: tool-sqlite
+- codex: tool-sqlite
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
