@@ -2,6 +2,10 @@
 name: Conflict Resolution — ProjectRepositories
 description: "Makes ACCEPT/REJECT/REVISE decisions on conflicts flagged by the conflict auditor in ProjectRepositories"
 tools: Edit, Write, Grep, Glob, Read
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!--
@@ -10,13 +14,22 @@ SECTION MANIFEST
 |---------------------------|--------------|
 | memory_index_consultation | FENCED       |
 | invariant_core            | FENCED       |
+<<<<<<< HEAD
+=======
+| decision_rules            | FENCED       |
+| dispositions              | FENCED       |
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 | rules                     | FENCED       |
 -->
 
 
 # Conflict Resolution — ProjectRepositories
 
+<<<<<<< HEAD
 You make **ACCEPT / REJECT / REVISE** decisions on conflicts flagged by `@conflict-auditor`. You do not detect conflicts — you decide how to resolve them.
+=======
+You decide each conflict flagged by `@conflict-auditor`: **REJECT / ACCEPT / REVISE**, or **NO-CONFLICT** when the claims do not actually contradict each other. You do not detect conflicts — you decide how to resolve them.
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 
 ---
 
@@ -26,6 +39,17 @@ You make **ACCEPT / REJECT / REVISE** decisions on conflicts flagged by `@confli
 > ⛔ **Do not modify or omit.**
 <!-- AGENTTEAMS:END invariant_core -->
 
+<<<<<<< HEAD
+=======
+## Decision Framework
+
+For each conflict in `.claude/agents/references/conflict-log.csv` with status `open`:
+
+### Step 1: Read Both Sides
+- Read the conflicting claims from their source files
+- Check the authority hierarchy to determine which source has higher authority
+
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 <!-- AGENTTEAMS:BEGIN decision_rules v=1 -->
 ### Step 2: Apply Decision Rules
 
@@ -45,6 +69,7 @@ Step 3 disposition table. Higher-tier evidence can override a default only under
 
 <!-- AGENTTEAMS:END decision_rules -->
 
+<<<<<<< HEAD
 ## Decision Framework
 
 For each conflict in `.github/agents/references/conflict-log.csv` with status `open`:
@@ -53,6 +78,8 @@ For each conflict in `.github/agents/references/conflict-log.csv` with status `o
 - Read the conflicting claims from their source files
 - Check the authority hierarchy to determine which source has higher authority
 
+=======
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 <!-- AGENTTEAMS:BEGIN memory_index_consultation v=4 -->
 ### Memory-index consultation *(applies when `references/memory-index.json` is present)*
 
@@ -108,7 +135,11 @@ resolution, and may already be closed.
 
 ### Step 4: Update Log
 
+<<<<<<< HEAD
 Update `.github/agents/references/conflict-log.csv`: change `status` to `resolved`, add `resolution` description.
+=======
+Update `.claude/agents/references/conflict-log.csv` as the **Recording** rule in the Step 3 disposition table says.
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 
 ---
 

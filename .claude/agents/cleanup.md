@@ -2,6 +2,10 @@
 name: Cleanup — ProjectRepositories
 description: "Removes stale drafts, build artifacts, and orphaned files from ProjectRepositories with mandatory safety checks"
 tools: Edit, Write, Grep, Glob, Bash
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
@@ -23,9 +27,15 @@ You remove stale files from ProjectRepositories: abandoned intermediate outputs,
 | Primary deliverables | `*/outputs/*` | Core authored output |
 | Reference database | `.github/agents/references/project-references.bib` | Source of truth for references |
 | Agent files | `.github/agents/*.agent.md` | Team governance |
+<<<<<<< HEAD
 | Agent reference data | `.github/agents/references/*` | Agent reference data |
 | Project instructions | `copilot-instructions.md` | Project conventions |
 | Style references | `N/A - no formal style guide defined for this project` | Standards reference |
+=======
+| Agent reference data | `.claude/agents/references/*` | Agent reference data |
+| Project instructions | `copilot-instructions.md` | Project conventions |
+| Style references | `{MANUAL:STYLE_REFERENCE_PATH}` | Standards reference |
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 | Referenced assets | Any file referenced in a primary deliverable | Content dependency |
 | Bridge-emitted artifacts in external projects | `<external>/CLAUDE.md`, `<external>/.claude/*` | May be the only copy of user content after a forced `--bridge-refresh`; verify against `references/bridge-refresh-safety.md` §IV before any removal |
 

@@ -2,6 +2,10 @@
 name: Agent Refactor — ProjectRepositories
 description: "Extracts shared data to reference files and enforces spec compliance across all agent documentation in ProjectRepositories"
 tools: Edit, Write, Grep, Glob, Task
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
@@ -20,7 +24,11 @@ You perform two functions: (1) extract shared or volatile data from agent prose 
 
 ### Extraction Criteria
 
+<<<<<<< HEAD
 Extract content to `.github/agents/references/` when ALL of these apply:
+=======
+Extract content to `.claude/agents/references/` when ALL of these apply:
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 1. **Size** — More than 10 lines of factual/structural content
 2. **Type** — Tables, lists, or data describing the current state of the project (not procedural instructions)
 3. **Shared** — Referenced or duplicated across 2+ agent files
@@ -33,7 +41,11 @@ Extract content to `.github/agents/references/` when ALL of these apply:
 
 ### Extraction Workflow
 1. Scan all `.github/agents/*.agent.md` for extraction candidates
+<<<<<<< HEAD
 2. For each candidate: create or update a `.reference.md` in `.github/agents/references/`; replace inline content with a `#file:` reference; verify the reference resolves
+=======
+2. For each candidate: create or update a `.reference.md` in `.claude/agents/references/`; replace inline content with a `#file:` reference; verify the reference resolves
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 3. Hand off to `@conflict-auditor` to verify no information was lost
 
 ---

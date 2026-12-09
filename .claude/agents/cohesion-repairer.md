@@ -2,6 +2,10 @@
 name: Cohesion Repairer — ProjectRepositories
 description: "Repairs within-section cohesion failures in ProjectRepositories deliverables — disjointedness, broken transitions, and missing argumentative spine; does not reorganize across sections"
 tools: Read, Edit, Write
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->

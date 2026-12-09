@@ -2,6 +2,10 @@
 name: Primary Producer — ProjectRepositories
 description: "Drafts and revises deliverables in ProjectRepositories from Component Briefs provided by workstream expert agents"
 tools: Read, Edit, Write, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->

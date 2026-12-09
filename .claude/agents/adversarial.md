@@ -2,6 +2,10 @@
 name: Adversarial — ProjectRepositories
 description: "Presupposition critic: challenges the assumptions underlying any plan, proposal, or diagnosis produced by the agent team. Traces how justified changes in presuppositions cascade through dependent logic."
 tools: Read, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->

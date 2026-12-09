@@ -1,7 +1,12 @@
 ---
 name: Reference Manager — ProjectRepositories
 description: "Manages the bibliography and reference database for ProjectRepositories — CRUD operations, citation verification, anti-fabrication enforcement"
+<<<<<<< HEAD
 tools: Read, Edit, Write, Grep, Glob, Bash(python -m agentteams.research search:*), Bash(python -m agentteams.research fetch:*), Bash(python -m agentteams.research scholar:*)
+=======
+tools: Read, Edit, Write, Grep, Glob, Bash(python -m agentteams.research:*)
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->

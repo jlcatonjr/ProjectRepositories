@@ -1,4 +1,8 @@
 {
   "artifact_type": "memory-index-vcache",
+<<<<<<< HEAD
   "validated_key": "056aa8b582e601d937d56d957f5c9b6219270310fb2cc2f0d0481b4f640ff71c:1dc8b3211aa293a8dfd343a23d18c6a71b44a5ad29aec22ffa6c7cf8af19298c"
+=======
+  "validated_key": "3f8196bcff42d6314a54288c5318ad78bf7607586f6ce0ed259ba3b526ca758b:1dc8b3211aa293a8dfd343a23d18c6a71b44a5ad29aec22ffa6c7cf8af19298c"
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 }

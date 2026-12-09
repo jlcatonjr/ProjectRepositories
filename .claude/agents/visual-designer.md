@@ -2,6 +2,10 @@
 name: Visual Designer — ProjectRepositories
 description: "Creates and revises diagrams and figures for ProjectRepositories using the approved diagram toolchain"
 tools: Read, Edit, Write, Bash, Grep, Glob
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->

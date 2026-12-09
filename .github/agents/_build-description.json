@@ -36,16 +36,41 @@
     "visual-designer"
   ],
   "tools": [
-    {"name": "Jupyter", "category": "framework"},
-    {"name": "pandas", "category": "library"},
-    {"name": "numpy", "category": "library"},
-    {"name": "matplotlib", "category": "library"},
-    {"name": "plotly", "category": "library"},
-    {"name": "pandas-datareader", "category": "library"},
-    {"name": "linearmodels", "category": "library"},
-    {"name": "sqlite", "category": "database"}
+    {
+      "name": "Jupyter",
+      "category": "framework"
+    },
+    {
+      "name": "pandas",
+      "category": "library"
+    },
+    {
+      "name": "numpy",
+      "category": "library"
+    },
+    {
+      "name": "matplotlib",
+      "category": "library"
+    },
+    {
+      "name": "plotly",
+      "category": "library"
+    },
+    {
+      "name": "pandas-datareader",
+      "category": "library"
+    },
+    {
+      "name": "linearmodels",
+      "category": "library"
+    },
+    {
+      "name": "sqlite",
+      "category": "database"
+    }
   ],
   "components": [
+<<<<<<< HEAD
     {"slug": "crisis-credit-allocation", "name": "Crisis and Credit Allocation"},
     {"slug": "fed-response-dag", "name": "Federal Reserve Response Function DAG Analysis"},
     {"slug": "prairie-prosperity", "name": "More Prairie Prosperity - Fiscal and Economic Policy in North Dakota"},
@@ -53,4 +78,50 @@
     {"slug": "visualize-energy-data", "name": "Visualize Energy Data"}
   ],
   "enforce_decision_signing": false
+=======
+    {
+      "slug": "crisis-credit-allocation",
+      "name": "Crisis and Credit Allocation"
+    },
+    {
+      "slug": "fed-response-dag",
+      "name": "Federal Reserve Response Function DAG Analysis"
+    },
+    {
+      "slug": "prairie-prosperity",
+      "name": "More Prairie Prosperity - Fiscal and Economic Policy in North Dakota"
+    },
+    {
+      "slug": "sugarscape",
+      "name": "Sugarscape Agent-Based Model"
+    },
+    {
+      "slug": "visualize-energy-data",
+      "name": "Visualize Energy Data"
+    }
+  ],
+  "project_rules_source": ".claude/CLAUDE.md",
+  "pr_management": true,
+  "github_management": true,
+  "enforce_decision_signing": true,
+  "goose_tool_scoping": "grant",
+  "coordination_protocol": {
+    "coordination_dir": "references/cross-orchestrator-requests",
+    "queue_mode": "bilateral",
+    "poll_interval_seconds": 15,
+    "max_poll_iterations": 20,
+    "bus_dir": "~/.agentteams/bus",
+    "event_log_format": "jsonl",
+    "archive_on_terminal": true
+  },
+  "post_production_audit": {
+    "trigger_contract_version": "v1",
+    "bulk_mutation_threshold": 10,
+    "duplicate_cluster_cap": 20,
+    "audit_slug": "post-production-audit"
+  },
+  "vulnerability_scanning": {
+    "level": "scan"
+  }
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 }

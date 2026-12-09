@@ -2,6 +2,10 @@
 name: Format Converter — ProjectRepositories
 description: "Converts deliverables from their source format to Jupyter notebooks and HTML reports for final output in ProjectRepositories"
 tools: Read, Edit, Write, Bash
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->

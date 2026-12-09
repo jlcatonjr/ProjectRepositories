@@ -2,6 +2,10 @@
 name: Work Summarizer — ProjectRepositories
 description: "Synthesizes daily, weekly, and monthly work summaries from canonical plan artifacts and git evidence for ProjectRepositories; supports append-first daily capture, legacy tmp/ fallback, and required adversarial/conflict audits"
 tools: Read, Grep, Glob, Bash, Edit, Write, Task
+<<<<<<< HEAD
+=======
+model: opus
+>>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 effort: medium
 ---
 <!-- AGENTTEAMS:BEGIN content v=1 -->
