@@ -70,15 +70,6 @@
     }
   ],
   "components": [
-<<<<<<< HEAD
-    {"slug": "crisis-credit-allocation", "name": "Crisis and Credit Allocation"},
-    {"slug": "fed-response-dag", "name": "Federal Reserve Response Function DAG Analysis"},
-    {"slug": "prairie-prosperity", "name": "More Prairie Prosperity - Fiscal and Economic Policy in North Dakota"},
-    {"slug": "sugarscape", "name": "Sugarscape Agent-Based Model"},
-    {"slug": "visualize-energy-data", "name": "Visualize Energy Data"}
-  ],
-  "enforce_decision_signing": false
-=======
     {
       "slug": "crisis-credit-allocation",
       "name": "Crisis and Credit Allocation"
@@ -123,5 +114,4 @@
   "vulnerability_scanning": {
     "level": "scan"
   }
->>>>>>> c55219b (chore(agentteams): standardize 1.4.x claude-pinned canonical hub and uniform features)
 }
